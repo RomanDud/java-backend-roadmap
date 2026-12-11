@@ -3,6 +3,16 @@ import java.util.Arrays;
 public class Main {
     public static void main(String[] args) {
 
+        Application first = new Application(50, "Yamaha");
+        Application second = new Application(100, "Kawasaki");
+
+        System.out.println(first.getApplicantName() + ": " + first.getScore() + " - " + (first.isPassed() ? "Passed" : "Failed"));
+        System.out.println(second.getApplicantName() + ": " + second.getScore() + " - " + (second.isPassed() ? "Passed" : "Failed"));
+
+
+    }
+
+    public static void firstExerciseExecution() {
         int[] scores = {72, 95, 81, 64, 100, 55};
 
         //execution

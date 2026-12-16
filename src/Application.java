@@ -7,6 +7,7 @@ public class Application {
         this.applicantName = applicantName;
     }
 
+
     public String getApplicantName() {
         return applicantName;
     }
@@ -18,4 +19,5 @@ public class Application {
     public boolean isPassed() {
         return score >= 70;
     }
+
 }
